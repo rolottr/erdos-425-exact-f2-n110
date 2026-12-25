@@ -1,0 +1,13 @@
+{
+  "exit_code": 0,
+  "mem_limit": "2G",
+  "script": "verify.py",
+  "script_sha256": "3f3e32d993d98ac535e0877d17b0940445f6313a8afee682a729ceb90bd7d1dc",
+  "status": "pass",
+  "stdout_bytes": 409,
+  "stdout_sha256": "9bea917118c3a56ffbd6e35d06cb85c6675cb02afa7d62fd154fbd7e6b361c73",
+  "stdout_tail": "RAW_EXACT_PYTHON PASS: N=1..22 100% match\nBASELINE_CHECK PASS: 87/87 match OEIS A400464 (1..64) + thpvz1437 (65..87)\nWITNESSES_CHECK PASS: 110/110 explicit witnesses verified from raw definition\nENGINE_B_LOCK PASS: all 23 new terms F(88)..F(110) uniquely locked by unforced ceilings\nMILESTONES: F(87)=40, F(88)=40, F(92)=42, F(100)=44 (pi(100)=25, +19), F(108)=48, F(110)=49 (pi(110)=29, +20)\nALL_CHECKS_PASS\n",
+  "stdout_truncated": false,
+  "timeout_seconds": 10.0,
+  "wall_seconds": 0.151
+}
